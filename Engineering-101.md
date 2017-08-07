@@ -10,6 +10,10 @@
 * TeamViewer
   * https://www.teamviewer.com/zhcn/credentials/free-for-personal-use/
 * 微信
+# Firewalla Setup
+1. 插入Micro SD卡
+1. 插入网线，网线另一头接入路由器LAN口或交换机
+1. USB电源接入MicroUSB接口, 接入后电源灯和网口灯亮起
 # Tips
 * N台设备在同一网络的时候需要将其中N-1台设备关闭网络监控功能，防止互相干扰
   * touch /home/pi/firewalla/bin/dev
