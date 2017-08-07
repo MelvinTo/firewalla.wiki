@@ -7,3 +7,5 @@
     * https://atom.io
   * Git
     * https://git-scm.com
+  * TeamViewer
+    * https://www.teamviewer.com/zhcn/credentials/free-for-personal-use/
