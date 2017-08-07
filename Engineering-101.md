@@ -16,6 +16,19 @@
 1. 插入Micro SD卡
 1. 插入网线，网线另一头接入路由器LAN口或交换机
 1. USB电源接入MicroUSB接口, 接入后电源灯和网口灯亮起
+## Running environment
+* Process
+  * FireMain
+  * FireApi
+  * FireKick
+  * FireMon
+* How to restart components
+  * sudo systemctl restart firemain
+  * sudo systemctl restart fireapi
+  * sudo systemctl restart firekick
+  * sudo systemctl restart firemon
+* Logs
+  * /home/pi/.forever/
 # Tips
 * N台设备在同一网络的时候需要将其中N-1台设备关闭网络监控功能，防止互相干扰
   * touch /home/pi/firewalla/bin/dev
