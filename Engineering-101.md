@@ -10,6 +10,8 @@
 * TeamViewer
   * https://www.teamviewer.com/zhcn/credentials/free-for-personal-use/
 * 微信
+# Testing
+* NODE_ENV=test mocha test/<test_file>
 # Firewalla Setup
 1. 插入Micro SD卡
 1. 插入网线，网线另一头接入路由器LAN口或交换机
