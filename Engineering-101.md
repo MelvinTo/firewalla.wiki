@@ -13,6 +13,7 @@
 * TeamViewer
   * https://www.teamviewer.com/zhcn/credentials/free-for-personal-use/
 * 微信
+* Register github account
 # Testing
 * Manual TestCases: https://github.com/firewalla/firewalla/blob/master/test/ManualTestCases.md
 * NODE_ENV=test mocha test/<test_file>
