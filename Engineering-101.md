@@ -8,6 +8,8 @@
   * https://atom.io
 * Git
   * https://git-scm.com
+* Win32DiskImager
+  * https://sourceforge.net/projects/win32diskimager/
 * TeamViewer
   * https://www.teamviewer.com/zhcn/credentials/free-for-personal-use/
 * 微信
