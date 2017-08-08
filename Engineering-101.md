@@ -2,6 +2,7 @@
   * https://www.kickstarter.com/projects/firewalla/firewalla-complete-cyber-security-solution-for-you/
 # Source code
   * https://github.com/firewalla/firewalla
+  * fork source code repository and contribute
 # Tools
 * Atom (IDE)
   * https://atom.io
